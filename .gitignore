@@ -7,3 +7,6 @@ art/gifs/
 moodboard*.html
 
 .DS_Store
+
+# Text drafts for the expansion, merged into the data files
+expansion/

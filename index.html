@@ -189,6 +189,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .sheet2 .situ { background: var(--paper); }
 .sheet2 .sec h3 { color: var(--fg); }
 .open p { font-size: 1.32rem; font-style: italic; line-height: 1.38; }
+.open p.you { font-size: 1.08rem; font-style: normal; line-height: 1.5; }
+.you, .open p.you b { font-family: var(--display); font-weight: 400; font-style: normal; font-size: 0.78em; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-ink); margin-right: 0.35em; }
 .jump { justify-self: center; background: none; border: 0; border-bottom: 1px solid var(--gold); padding: 2px 1px; font-family: var(--display); font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fg2); cursor: pointer; }
 .jump:hover { color: var(--fg); }
 .facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--gold); border: 1px solid var(--gold); }
@@ -428,7 +430,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   E.forEach(function (e) { e.r = window.EMPIRE_READINGS[e.id]; e.roast = (window.EMPIRE_ROASTS || {})[e.id] || e.epithet; });
   var SQ = MM.SITUATION, ALLQ = Q.concat(SQ);
   D.CHAPTERS.push({ at: Q.length, title: "This Year", line: "Six questions about now, not about you. Empires have weather too." });
-  D.findMoment = function (t, m, st) { var c = E.filter(function (e) { return e.t === t && e.m === m; }); var k = c.filter(function (e) { return e.state === st; }); return k[0] || c[0] || E[0]; };
+  D.findMoment = function (t, m, st, lean) { var c = E.filter(function (e) { return e.t === t && e.m === m; }); var k = c.filter(function (e) { return e.state === st; }); if (k.length > 1) { var l = k.filter(function (e) { return e.lean && e.lean === lean; })[0] || k.filter(function (e) { return !e.lean; })[0]; if (l) return l; } return k[0] || c[0] || E[0]; };
   var REDUCED = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var $ = function (id) { return document.getElementById(id); };
   var state = { view: "intro", i: 0, answers: [], chapterSeen: {} };
@@ -439,7 +441,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
   function flagRatio(e) { return e.flagRatio || "3 / 2"; }
   function yearLabel(y) { return y.indexOf("bc") === 0 ? y.slice(2) + " BC" : (+y < 1000 ? "AD " + y : y); }
   function yearOf(e) { return yearLabel(window.HIST_BORDERS[e.mapKey].year); }
-  function momentYear(e) { return e.moment.replace(/^.* in /, ""); }
+  function momentYear(e) { return / in /.test(e.moment) ? e.moment.replace(/^.* in /, "") : "today"; }
+  function readingYear(e) { return e.nowYear || momentYear(e); }
+  var STATE_RANK = { high: 0, strain: 1, cross: 2 }, STATE_NAME = { high: "Height", strain: "Strain", cross: "Crossroads" };
+  function byHouse(a, b) { return "CXM".indexOf(a.m) - "CXM".indexOf(b.m) || STATE_RANK[a.state] - STATE_RANK[b.state]; }
   function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;"); }
   function cap1(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
 
@@ -570,6 +575,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   function harmonyLine(o) { return HARM[o.t]; }
   function clashLine(o, i) { return "A " + D.TEMPERAMENTS[o.t].name + ", and a fellow " + D.MODES[o.m].name.toLowerCase() + ". " + CLASHT[o.t][i % 2]; }
   function compat(e) {
+    if (e.compat) { var pick = function (l) { return l.map(function (x) { return [D.byId[x[0]], x[1]]; }).filter(function (x) { return x[0]; }); }; return { allies: pick(e.compat.allies), rivals: pick(e.compat.rivals) }; }
     var others = E.filter(function (o) { return o.id !== e.id; });
     var kin = others.filter(function (o) { return o.t === e.t && o.m !== e.m && o.state === e.state; })[0] || others.filter(function (o) { return o.t === e.t && o.m !== e.m; })[0];
     var har = others.filter(function (o) { return o.t === HARMONY[e.t] && o.m !== e.m && o.state === e.state; })[0] || others.filter(function (o) { return o.t === HARMONY[e.t]; })[0];
@@ -619,7 +625,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   }
   function orderedCards() {
     var out = [];
-    ["F", "E", "A", "W"].forEach(function (t) { out = out.concat(E.filter(function (e) { return e.t === t; }).sort(function (a, b) { return "CXM".indexOf(a.m) - "CXM".indexOf(b.m) || (a.state === "high" ? 0 : 1) - (b.state === "high" ? 0 : 1); })); });
+    ["F", "E", "A", "W"].forEach(function (t) { out = out.concat(E.filter(function (e) { return e.t === t; }).sort(byHouse)); });
     return out;
   }
   /* ---------- the swipe deck (phones) ---------- */
@@ -813,11 +819,15 @@ button { font: inherit; color: inherit; cursor: pointer; }
     var t = { F: 0, E: 0, A: 0, W: 0 }, m = { C: 0, X: 0, M: 0 };
     Q.forEach(function (q, i) { var a = q.a[state.answers[i]]; if (!a) return; var w = 1 + (Q.length - i) * 0.001; if (a.t) t[a.t] += w; else m[a.m] += w; });
     var tk = Object.keys(t).sort(function (x, y) { return t[y] - t[x]; }), mk = Object.keys(m).sort(function (x, y) { return m[y] - m[x]; });
-    var hi = 0, st = 0, tags = [];
-    SQ.forEach(function (q, i) { var a = q.a[state.answers[Q.length + i]]; if (!a) return; if (a.s === "high") hi++; else st++; tags.push([a.s, a.tag]); });
-    var stt = st >= hi ? "strain" : "high"; /* a 3 to 3 tie counts as strain: five of the six questions offer two "doing well" answers, so otherwise strain cards almost never appear */
+    var tags = [];
+    var sc = { high: 0, strain: 0, cross: 0 };
+    /* Five of the six questions offer two "doing well" answers, so each one counts 0.6. Ties go to Crossroads, then Strain.
+       With random answers this gives roughly 27% Height, 36% Strain and 38% Crossroads. */
+    SQ.forEach(function (q, i) { var a = q.a[state.answers[Q.length + i]]; if (!a) return; sc[a.s] += a.s === "high" ? 0.6 : 1; tags.push([a.s, a.tag]); });
+    var top = Math.max(sc.high, sc.strain, sc.cross) - 1e-9, stt = sc.cross >= top ? "cross" : sc.strain >= top ? "strain" : "high";
     var now = tags.filter(function (x) { return x[0] === stt; }).map(function (x) { return x[1]; }).slice(0, 2);
-    return { sun: D.findMoment(tk[0], mk[0], stt), moon: D.findMoment(tk[1], mk[0], stt), rising: D.findMoment(tk[0], mk[1], stt), now: now };
+    /* When two cards share a house and a state, the second-strongest mode picks between them (the card's lean). */
+    return { sun: D.findMoment(tk[0], mk[0], stt, mk[1]), moon: D.findMoment(tk[1], mk[0], stt, mk[1]), rising: D.findMoment(tk[0], mk[1], stt, mk[2]), now: now };
   }
 
   var CHAPTERS = [
@@ -876,7 +886,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   window.addEventListener("resize", function () { if (state.view === "result") { stickVars(); rbarQueue(); } });
   function relList(items) { return "<ul>" + items.map(function (r) { var o = r[0]; return "<li>" + flagStill(o) + "<div><b>" + o.name + ", " + momentYear(o) + "</b><span>" + r[1] + "</span></div></li>"; }).join("") + "</ul>"; }
   function showResult(res) {
-    var e = res.sun, T = D.TEMPERAMENTS[e.t], M = D.MODES[e.m], art = "art/sections/" + e.id + "-", cp = compat(e), R = e.r, yr = momentYear(e);
+    var e = res.sun, T = D.TEMPERAMENTS[e.t], M = D.MODES[e.m], art = "art/sections/" + e.id + "-", cp = compat(e), R = e.r, yr = readingYear(e);
     function fact(k, v, sub) { return "<div><span class=\"caps\">" + k + "</span><b>" + v + "</b>" + (sub ? "<i>" + sub + "</i>" : "") + "</div>"; }
     function traits(k, list) { return "<div><h3>" + k + "</h3><ul>" + list.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul></div>"; }
     var nowQ = (res.now || []).map(function (t) { return "<p>" + MM.NOW[t] + "</p>"; }).join("") + (e.nowLine ? "<p>" + e.nowLine + "</p>" : "");
@@ -887,7 +897,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
       (res.now ? "" : '<button class="backbtn" id="back-top" type="button"><span aria-hidden="true">&#8249;</span> ' + backLabel + "</button>") +
       '<div class="r-head">' + flagWave(e) + '<div><span class="caps">' + (res.now ? "Your card" : "From the deck") + '</span><h1>' + e.name + ", " + yr + "</h1></div></div>" +
       '<p class="r-roast' + (e.roast.length > 60 ? " long" : "") + '">' + e.roast.split(/(?<=[.?])\s+/).map(function (x) { return '<span class="hl">' + x + "</span>"; }).join(" ") + "</p>" +
-      '<p class="r-lead">' + T.name + " · " + M.name + " · " + (e.state === "strain" ? "Strain" : "Height") + ". Your sign, your three cards, and the year you happen to be in.</p>" +
+      '<p class="r-lead">' + T.name + " · " + M.name + " · " + STATE_NAME[e.state] + ". Your sign, your three cards, and the year you happen to be in.</p>" +
       '</header><section class="band glance">' + st("At a glance", "Your three cards") +
       '<div class="boxes">' +
         '<div class="box">' + flagStill(res.sun) + '<div><span class="caps">Who you are</span><b>' + res.sun.name + ", " + momentYear(res.sun) + "</b><p>" + res.sun.epithet + "</p></div></div>" +
@@ -915,16 +925,16 @@ button { font: inherit; color: inherit; cursor: pointer; }
       chapter(4, "ch-rel", yr,
         '<div class="rel-wrap"><p class="note">Compatibility goes by sign. What these empires did to each other in history does not count here.</p><div class="rel"><div><h3>Gets along with</h3>' + relList(cp.allies) + "</div><div><h3>Clashes with</h3>" + relList(cp.rivals) + "</div></div></div>") +
       chapter(5, "ch-year", yr,
-        '<section class="sec situ"><div class="yr">' + yr + '</div><div class="open"><p>' + R.open + "</p></div></section>" +
+        '<section class="sec situ"><div class="yr">' + yr + '</div><div class="open"><p>' + R.open + "</p>" + (R.openYou ? '<p class="you"><b>For you.</b> ' + R.openYou + "</p>" : "") + "</div></section>" +
         chartSlot(e, "sit") +
-        sec("How you got here", "The road here", R.how) +
+        sec("How you got here", "The road here", R.how.concat(R.howYou ? ['<b class="you">For you.</b> ' + R.howYou] : [])) +
         sec("Who is on the map", "The players", [R.around, "<small>These are the real players of the year, which is a different question from who suits you.</small>"], art + "situation.jpg", true) +
         sec("In your life", "Your year, translated", R.life) +
         (nowQ ? '<section class="sec now">' + st("Right now", "The dispatch") + "<blockquote>" + nowQ + "</blockquote></section>" : "") +
         sec("What history teaches", "A word to the wise", R.next) +
         '<div class="r-end">' +
         (res.now ? '<div class="actions"><button class="btn" id="copy" type="button">Copy my reading</button><button class="btn ghost" id="retake" type="button">Draw again</button></div>' : '<div class="actions"><button class="btn" id="take" type="button">Which empire am I?</button><button class="btn ghost" id="back-bottom" type="button">' + backLabel + '</button></div>') +
-        '<p class="credits"><b>Flag:</b> ' + D.FLAG_CREDITS[e.flagKey].note + " " + D.FLAG_CREDITS[e.flagKey].file + ", by " + D.FLAG_CREDITS[e.flagKey].by + ", " + D.FLAG_CREDITS[e.flagKey].license + ", via Wikimedia Commons. <b>Borders:</b> drawn for " + yearOf(e) + " from the historical-basemaps dataset (GPL v3), the nearest year it offers. <b>Coastlines:</b> Natural Earth. <b>Art:</b> generated with ChatGPT. " + D.BRAND.disclaimer + "</p></div>") +
+        '<p class="credits"><b>Flag:</b> ' + D.FLAG_CREDITS[e.flagKey].note + " " + D.FLAG_CREDITS[e.flagKey].file + ", by " + D.FLAG_CREDITS[e.flagKey].by + ", " + D.FLAG_CREDITS[e.flagKey].license + ", via Wikimedia Commons. <b>Borders:</b> drawn for " + yearOf(e) + (e.nowYear ? ", from today's Natural Earth boundaries." : e.borderNote ? ", " + e.borderNote : " from the historical-basemaps dataset (GPL v3), the nearest year it offers.") + " <b>Coastlines:</b> Natural Earth. <b>Art:</b> generated with ChatGPT. " + D.BRAND.disclaimer + "</p></div>") +
       "</div></div>";
     $("view-result").innerHTML = h; setView("result"); chartsLoad(e);
     $("rbar").dataset.yr = yr; stickVars(); rbarUpdate();
@@ -944,12 +954,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
   function fallbackCopy(text) { var ta = document.createElement("textarea"); ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.left = "-9999px"; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); } catch (e) {} document.body.removeChild(ta); }
   function renderDeck() {
     var secs = ["F", "E", "A", "W"].map(function (t) {
-      var T = D.TEMPERAMENTS[t], cards = E.filter(function (e) { return e.t === t; }).sort(function (a, b) { return "CXM".indexOf(a.m) - "CXM".indexOf(b.m) || (a.state === "high" ? 0 : 1) - (b.state === "high" ? 0 : 1); });
+      var T = D.TEMPERAMENTS[t], cards = E.filter(function (e) { return e.t === t; }).sort(byHouse);
       return '<section class="dk-sec"><div class="dk-head"><h2>' + T.plural + "</h2><p>" + cap1(T.line) + '.</p></div><div class="dk-grid">' + cards.map(function (e) {
         return '<button type="button" class="dk" data-id="' + e.id + '" aria-label="Open ' + esc(e.name + ", " + momentYear(e)) + '"><span class="dk-top"><span class="dk-name">' + e.name + '</span><img class="dk-flag" src="flags/' + e.flagKey + '.svg" alt=""></span><img class="dk-art" src="art/thumbs/' + e.id + '.jpg" alt="" loading="lazy"><span class="dk-foot"><span>' + momentYear(e) + "</span><span>" + D.MODES[e.m].name + "</span></span></button>";
       }).join("") + "</div></section>";
     }).join("");
-    $("view-deck").innerHTML = '<div class="dk-title"><h1>The deck</h1><p>Twenty-four empires, four temperaments. Open any card.</p></div>' + secs + '<button class="btn dk-end" id="deck-go" type="button">Which empire am I?</button>';
+    $("view-deck").innerHTML = '<div class="dk-title"><h1>The deck</h1><p>Thirty-seven empires, four temperaments. Open any card.</p></div>' + secs + '<button class="btn dk-end" id="deck-go" type="button">Which empire am I?</button>';
     $("deck-go").addEventListener("click", startQuiz);
     [].slice.call($("view-deck").querySelectorAll(".dk")).forEach(function (el) { el.addEventListener("click", function () { openCard(D.byId[el.dataset.id], "deck"); }); });
     setView("deck");

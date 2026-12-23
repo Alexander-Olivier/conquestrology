@@ -23,5 +23,18 @@ window.EMPIRE_ROASTS = {
   mughal: "You’ve studied every religion and you still can’t pick a restaurant.",
   austria: "Why win a battle when you can write the treaty?",
   hre: "Your job title has three words in it, and none of them are true.",
-  ottoman1900: "You’ve been “fine” for forty years. Your relatives have started measuring the furniture."
+  ottoman1900: "You’ve been “fine” for forty years. Your relatives have started measuring the furniture.",
+  norse: "You found America, got bored, and went home.",
+  ussr: "Your five-year plan is in its eleventh year.",
+  commonwealth: "You once moved into your rival’s house and called it a visit.",
+  persia: "Your road trip has 111 rest stops and you planned every one.",
+  chinanow: "You’ve built three cities since you last texted back.",
+  aztec: "You built your whole life on a lake and called it stable.",
+  dutch: "You once paid a house for a flower. You’d do it again.",
+  mali: "You tipped so much on holiday that the city’s prices never recovered.",
+  athens: "You invented democracy so everyone could hear your opinion.",
+  usanow: "Your family group chat has two news channels and no survivors.",
+  dacia: "You told Rome no for years, and they built a column about it.",
+  eunow: "Twenty-seven people in the group chat, and one of them always says no.",
+  france1958: "Three bad years, one new constitution, and you walk in like you won."
 };

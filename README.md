@@ -1,8 +1,8 @@
 # Conquestrology
 
-Astrology, with receipts. A personality quiz that parodies zodiac signs: answer 26 questions and find out which of 24 historical empires you are, at a specific moment in its history.
+Astrology, with receipts. A personality quiz that parodies zodiac signs: answer 26 questions and find out which of 37 historical empires you are, at a specific moment in its history.
 
-Twelve houses (four temperaments by three modes), each with one card at its height and one under strain. Every card has a zodiac-style reading of who you are in any year, and a narrative of the year you happen to be in.
+Twelve houses (four temperaments by three modes), each with one card at its height, one under strain and one at a crossroads. Every card has a zodiac-style reading of who you are in any year, and a narrative of the year you happen to be in.
 
 ## Run it
 
@@ -20,7 +20,7 @@ Then open http://localhost:8791/index.html. To preview a specific homepage headl
 |---|---|
 | `index.html` | The app: markup, styles and logic |
 | `data.js` | Brand copy, homepage headlines, the 20 personality questions, the first 12 empires |
-| `moments.js` | The 6 situation questions and the other 12 cards |
+| `moments.js` | The 6 situation questions, the second 12 cards and the 12 Crossroads cards of the expansion, and France 1958 |
 | `readings.js` | The long readings: the sign and the year narrative for each card |
 | `bedroom.js`, `art/bed/` | The "In bed" chapter and its illustration for each card |
 | `roasts.js` | The one-liner aimed at the reader on each card, used as the result page headline and in the share text |
@@ -40,7 +40,11 @@ Add `MAP_W=420 MAP_H=400 MAP_LABEL=1.12 MAP_FURN=.72` in front for the phone ver
 
 ## Quiz rule worth knowing
 
-The quiz picks a card by temperament, mode and state. Every house must hold exactly one `high` and one `strain` card, or a card becomes unreachable. Check this whenever a card is added or moved.
+The quiz picks a card by temperament, mode and state. Every house must hold at least one `high`, one `strain` and one `cross` card, or a card becomes unreachable. When two cards share a house and a state (France 1958 and the EU), the one with a `lean` wins when that is your second-strongest mode. Check this whenever a card is added or moved.
+
+The state comes from the six situation questions. Each has one Crossroads answer, and most have two "doing well" answers, so a Height answer counts 0.6 and the others count 1. Ties go to Crossroads, then Strain. With random answers that gives roughly 27% Height, 36% Strain and 38% Crossroads.
+
+The three cards set today (`chinanow`, `usanow`, `eunow`) carry a `nowYear` used in chapter VI, and their borders come from Natural Earth rather than historical-basemaps.
 
 ## Credits
 

@@ -788,4 +788,563 @@ R.ottoman1900 = {
     "Watch out for informers in place of friends, for promises of reform that you take back, and for impatient young people who would have been your allies if you had let them in."
   ]
 };
+R.norse = {
+  "strengths": [
+    "Nerve",
+    "Range",
+    "Self-reliance",
+    "Storytelling"
+  ],
+  "flaws": [
+    "Restless",
+    "Settles things at volume",
+    "Leaves before the end",
+    "Treats every coast as an invitation"
+  ],
+  "lucky": "A following wind",
+  "avoid": "Asking for directions",
+  "sign": [
+    "The Norse are the sign of the person who has already left. Other signs think about the trip. You're halfway across the North Sea in a borrowed boat with no plan for the way back. You turn up somewhere, take what you came for, and by next summer you've married into the family and you're running the local council. You collect coastlines the way other people collect fridge magnets.",
+    "You're blunt, brave and practical, and much funnier than people expect. You say exactly what you think, then tell a long story about it with a twist at the end. You make your own rules, and you hold a meeting outdoors so everyone can hear you announce them. People call you a barbarian, usually just before they ask you to be their bodyguard."
+  ],
+  "best": "You go first. Where everyone else sees the edge of the map, you see a weekend. You build a life anywhere, out of almost nothing, and you leave every place more interesting than you found it, if slightly on fire. In a crisis, you're the one who already has a boat.",
+  "worst": "You confuse restlessness with freedom. Every few years you raid your own life: a new city, a new job, a new person, and then you get bored and go home. You settle arguments at volume, you take whatever isn't nailed down, and you think an apology is a long poem about how it was actually heroic.",
+  "love": [
+    "You fall fast and you fall far. You show up at their door unannounced, with a present from somewhere they've never heard of, and you mean every word of it. You're passionate, loyal for as long as you're there, and terrible at writing back.",
+    "The problem is the sailing season. When the weather turns, you start looking at the horizon, and your partner learns to read the signs. The one who keeps you is the one who gets on the boat. You need someone with their own sword and their own saga."
+  ],
+  "friends": "You don't have friends, you have a crew: people who've rowed through something with you. You'll drink with them, fight for them, and insult them at their weddings, in verse. Every time you move you lose touch with a whole country of friends, and then you show up twenty years later as if no time has passed.",
+  "work": "You're the founder of the outpost. You open the new market, the new office, the client in the country nobody else would fly to. For the first eighteen months you're unbeatable. After that someone has to do the admin, and it isn't going to be you.",
+  "money": "You earn in bursts and spend on feasts. Your savings are silver, under the floor, in several countries, and you've forgotten where some of it is. Archaeologists will find it in a thousand years and be thrilled.",
+  "open": "It's the year 1000, and the Icelanders are standing in a field arguing about God. Out at the edge of the world, Leif Erikson has just come back from a coast with grapes, timber and no name, and he's calling it Vinland. In the east, your cousins run Kyiv. In the south, your other cousins are the emperor's bodyguard in Constantinople. You've never been bigger, and you've never been less sure what you are.",
+  "openYou": "You're at the point where your life is spread across too many places to call any of them home. You've got a cousin in every city and a story from every trip, and nobody quite knows what you stand for, including you.",
+  "how": [
+    "You started as a few thousand farmers in the fjords, with excellent boats and not enough land. In 793 you landed at the monastery of Lindisfarne, and word went round Europe that the sea itself had turned violent. For two centuries after that you came every summer: up the Seine to Paris, up the Thames to London, round Spain into the Mediterranean, and down the Russian rivers to the Caspian to trade with the merchants of Baghdad.",
+    "Then you started staying. You settled half of England, which the English called the Danelaw. The king of the Franks gave you Normandy in 911 to make you stop. You took the river roads of the east and founded the cities of the Rus. You found an empty Iceland and built a parliament there in 930, then went on to Greenland and, this year, America. You're everywhere, and none of it is one country."
+  ],
+  "howYou": "You started with very little and an excellent way of getting out. Leaving has always worked for you: every new place made you bigger. That's why it's hard to see that leaving might now be the thing holding you back.",
+  "around": "The emperor in Constantinople is the big employer who pays you very well to do the job nobody else will, and his church has just converted your cousins in Kyiv, the way a big company swallows a startup. The English are the ex who pays you to stay away, which only makes you visit more. The kings at home are the parents who want you to settle down and have started insisting. Iceland is the friend who has finally decided to put their life to a vote. And in Vinland, the locals are the new city that never asked for you, and there are more of them.",
+  "life": [
+    "If you're the Norse this year, it looks like this. You've lived in five cities, worked in three industries and dated across two continents. You have great stories and very little furniture. Your friends are getting married, converting to mortgages, and asking, kindly, when you're going to pick something.",
+    "That's the crossroads: visit or stay. Both are good lives, but you can't do both forever. Do what the Icelanders did this year. Their lawspeaker lay under a cloak for a day and a night, thought about it, and chose. Take a quiet weekend with no phone, and decide which place, which person or which thing you're going to stay for."
+  ],
+  "next": [
+    "You are brave enough to go where nobody has a map, and the places you reach will remember you. The lesson is that adventurers become founders only when they stay somewhere long enough to build. The journeys make the stories. The settling makes the kingdoms.",
+    "Watch out for leaving every place before it becomes yours, for discoveries you never write down, and for mistaking restlessness for freedom."
+  ]
+};
+R.ussr = {
+  "strengths": [
+    "Nerve",
+    "Scale",
+    "Discipline",
+    "Big ideas"
+  ],
+  "flaws": [
+    "Paperwork",
+    "Paranoia",
+    "Promises in five-year units",
+    "Builds walls to keep friends in"
+  ],
+  "lucky": "A clear launch window",
+  "avoid": "Asking what happened to the last plan",
+  "sign": [
+    "The Soviet Union is the sign of the person with a plan for everything, including the plan. You don't do things, you launch programmes. You have a five-year plan for your career, your fitness and your marriage, with quotas for all three, and you've reported that you exceeded them. When people ask how it's going, you say \"ahead of schedule\" and change the subject.",
+    "You're serious, enormous, and much more sentimental than you look. You cry at parades. You have a dacha, a samovar and a cousin in the ministry. You believe deeply in the future, which is lucky, because the present has a two-year waiting list. And every so often you do something so astonishing that the whole world stops and looks up."
+  ],
+  "best": "You aim at the impossible and sometimes hit it. You take a country of peasants and put a man in orbit within a lifetime. You can rally everyone you know behind one great goal, and you're brave in a way that doesn't need applause. When it's cold and dark, you're the one still working.",
+  "worst": "You'd rather fake the numbers than admit the plan is wrong. You keep secrets from the people closest to you, you read their post, and you build walls and call them protection. You can talk for four hours about the bright future while the roof leaks, and you're sure that anyone who complains is working for the other side.",
+  "love": [
+    "You love on a grand scale and a strict timetable. You propose with a speech. You want a comrade, not a fling: someone who'll march with you, queue with you and believe in the same tomorrow. You're far more romantic than your flat suggests.",
+    "Your problem is jealousy. You want to know where your partner is, who they talk to and what they think, and you have been known to read their diary \"for their own safety\". Give them a few freedoms. The ones who stay are the ones who chose to, and the wall doesn't help."
+  ],
+  "friends": "Your friends are a bloc. You see them often, you agree with them in public, and you're deeply hurt when one of them wants to visit someone else. Your best friend has just stopped speaking to you over a disagreement about theory, and you both pretend it's about something else.",
+  "work": "You run the department like a ministry: targets, reports, a portrait on the wall and three people checking each other's work. You deliver the huge project everyone said was impossible. You also deliver four thousand left boots, because the plan said boots.",
+  "money": "Money isn't the point, you'll tell anyone who asks. The plan is the point. You have plenty of everything nobody needs and a waiting list for everything they do. You keep your real savings in dollars, in a jar, which you would deny in front of the committee.",
+  "open": "It's April 1961, and a 27-year-old pilot called Yuri Gagarin has just gone round the Earth and come back smiling. The Americans are three weeks behind and furious. In October, at the Party Congress, you'll promise that your citizens will be living under full communism by 1980. That same month you test the largest bomb ever built, just so everyone's clear. You're on top of the world, literally, and you're about to find out what that costs.",
+  "openYou": "You've just pulled off the thing everyone said was impossible, in public, and now you're making even bigger promises to keep the feeling going. Some of them you can't keep, and part of you knows it.",
+  "how": [
+    "You started in 1917 in the ruins of an empire, with a revolution, a civil war and a library of theory. You built factories out of fields in a decade, at a price nobody at the time was allowed to count. In 1941 the Germans came, and you lost more people than any country has lost in any war, and you kept going all the way to Berlin.",
+    "After 1945 you held half of Europe and made a bloc out of it. You got the bomb in 1949, the first satellite in 1957, and now the first man in space. Stalin is dead, and this October you'll quietly carry him out of the mausoleum in the middle of the night. Your leader now is Khrushchev: loud, funny, born a peasant, and convinced you can overtake America in meat, milk and butter."
+  ],
+  "howYou": "You came from hard times and made yourself into something enormous by sheer will, at a cost you don't like to add up. You survived the worst thing that could happen to you, and it convinced you that you can survive anything. It's also why you trust nobody.",
+  "around": "America is the rival you measure everything against, the colleague whose promotion you check before your own, in rockets, chess and hockey. Cuba is the new friend who lives right next door to your rival, which you enjoy far too much. Berlin is the friend who keeps trying to leave the group, so you've changed the locks. China is the protégé who has just walked out and is telling everyone you've gone soft. Your half of Europe is the family at Christmas: quiet, polite and counting the minutes.",
+  "life": [
+    "If you're the Soviet Union this year, it looks like this. You've just had your biggest win: the medal, the launch, the promotion, the moment everyone turned to look. People are reading about you. You've already announced the next three impossible goals. Meanwhile the fridge is broken, the bathroom has been leaking for a year, and the people at home have stopped mentioning it.",
+    "That's the crossroads: the spectacular or the everyday. The spectacular gets you on the front page. The everyday is what people actually live in. This year, before you launch anything else, fix the fridge. Literally: pick the three boring things at home that everyone has been queuing for, and do them."
+  ],
+  "next": [
+    "Your ambition is real, and you have just done something nobody thought possible. The lesson is that a plan can reach the stars while everyday life is still waiting in a queue. Systems that report success on paper and stop hearing complaints lose the trust of the very people who built the rocket.",
+    "Watch out for promising a date you cannot meet, for numbers that look better than reality, and for walls built to keep people in rather than to keep danger out."
+  ]
+};
+R.commonwealth = {
+  "strengths": [
+    "Daring",
+    "Tolerance",
+    "Style",
+    "Love of freedom"
+  ],
+  "flaws": [
+    "Can't decide",
+    "Every grudge is a veto",
+    "Lives beyond its means",
+    "Thinks the cavalry will fix it"
+  ],
+  "lucky": "A charge downhill",
+  "avoid": "Unanimous votes",
+  "sign": [
+    "The Commonwealth is the sign of the person who is two people at once and has never finished arguing about it. You married someone very different from you and merged your households, your friends and your debts, and it worked better than anyone expected. You're big, generous, cultured and loud. You host the party, you dance first, and you insist that everyone has a right to an opinion.",
+    "You love freedom so much it's a problem. You won't let anyone tell you what to do, including yourself. Every decision in your life is a parliament, and any single member can bring it down. You also have a dramatic streak a mile wide: you'd turn up to a business meeting with feathers on your back, just in case."
+  ],
+  "best": "You make room for everyone. Catholics, Protestants, Orthodox, Jews and Muslims all live under your roof, at a time when everyone else is burning people for less. You're brave without being cruel, you value your friends' freedom as much as your own, and when you finally commit, you charge, and nothing on earth stands in your way.",
+  "worst": "You can't make a decision to save your life, and one day that will be literal. You let every grudge turn into a veto. You spend money you don't have on parties, horses and clothes, and you let the neighbours meddle in your affairs because it's easier than agreeing with your own family.",
+  "love": [
+    "You're a romantic of the old school: duels, serenades, poetry and a horse under the window. You fall for people who aren't like you at all, and you make it work through stubbornness and charm. You want a real union, two equals who keep their own names.",
+    "The trouble is that you insist on unanimity. You won't move flat, change jobs or get a dog unless both of you agree, and your mother too. Somewhere in your relationship there's a single \"no\" that has been blocking everything for years. Find it."
+  ],
+  "friends": "Your friends are a confederation: nobles, artists, a few foreign exiles, and the one cousin who keeps threatening to leave. Everyone gets a vote, and you hold a lot of meetings. Your friendships survive anything except someone asking you all to agree.",
+  "work": "You work in a partnership where every partner has a veto, and you love it, until the day it means nothing ships. You're brilliant on the big day: the pitch, the launch, the charge. You're slower with the four hundred small decisions that come before it.",
+  "money": "Your money comes from grain, sold down the river, and goes on everything beautiful: horses, silk, Turkish carpets and a portrait of yourself in armour. The treasury is always empty, because nobody wants to vote for taxes, least of all you.",
+  "open": "It's the summer of 1610, and your hussars have just smashed an army four times their size at Klushino, outside Moscow. Within weeks the Russian nobles offer the crown of the tsars to your king's teenage son, and in the autumn your soldiers march into the Kremlin. For a moment the biggest country in Europe could become yours, almost by accident. Your king, back home, would rather have it himself, and he's thinking it over.",
+  "openYou": "You've just won big, almost by accident, and suddenly you're being offered something far larger than you planned for. It could be yours. It could also swallow you, and you're not the only one in the family who wants it.",
+  "how": [
+    "You began as two countries: Poland, Catholic and Latin, and Lithuania, enormous, pagan until quite late, and full of Orthodox Slavs. In 1386 a Lithuanian grand duke married a Polish queen, and for two centuries the two countries shared a king and argued about everything else. In 1569 at Lublin you made it official: one Commonwealth, one parliament, two armies and two treasuries.",
+    "Then you did something no one else in Europe had dared. You let the nobles elect the king, and you made him sign a list of their freedoms before he was crowned. In 1573, with Paris still recovering from a massacre of Protestants, you promised that no one in your country would be harmed for their faith. Your king is Swedish by birth and has lost the Swedish crown, and now he'd like Russia's."
+  ],
+  "howYou": "You're the product of an unlikely marriage that worked: two very different people, families or halves of yourself, who agreed to share everything except the arguments. You run your life by consensus, and you're proud of it. It's beautiful. It's also slow.",
+  "around": "Russia is the company in chaos that has just offered you the top job: no boss, two fake ones and nobody getting paid, which is exactly why they want you. Sweden is the relative who took your old job and resents you personally. The Ottomans and the Tatars are the neighbours who come round every summer and take things. The Habsburgs are the friendly in-laws. And your nobles at home are your family, watching you go for the big job with pride and suspicion, mostly suspicion.",
+  "life": [
+    "If you're the Commonwealth this year, it looks like this. Something huge has just landed in your lap: the job, the partner, the house, the move. You didn't fully plan it, which is your style. And instead of grabbing it, you've called a family meeting, everyone has an opinion, and your dad wants to negotiate it himself.",
+    "That's the crossroads: take it on their terms or lose it on yours. The Russians offered the crown to the son, on condition that he convert. His father wanted it for himself, on his own terms, and lost it. If something big is offered to you this year, read the conditions, decide quickly, and don't send your dad to negotiate."
+  ],
+  "next": [
+    "Your freedom and your love of debate are your best features, and you were ahead of your time in ways people still admire. The lesson is that a free house still needs a way to decide. When a single veto can stop everything, the neighbours start deciding for you.",
+    "Watch out for hesitating while the offer is on the table, for letting one objection block everything else, and for neighbours who agree on nothing except that they would like your share."
+  ]
+};
+R.persia = {
+  "strengths": [
+    "Organisation",
+    "Tolerance",
+    "Vision",
+    "Hospitality"
+  ],
+  "flaws": [
+    "Micromanages",
+    "Thinks bigger always wins",
+    "Takes every no personally",
+    "Punishes the weather"
+  ],
+  "lucky": "A good road",
+  "avoid": "Small Greek cities",
+  "sign": [
+    "Persia is the sign of the person who organises the trip for everyone. You book the hotels, plan the stops, make a spreadsheet of who's allergic to what, and print the itinerary. You've built a life so well run that other people quietly move into it. You let them keep their habits, their gods and their strange music, as long as they turn up on time and pay their share.",
+    "You're magnificent and a bit grand. Your home has columns. You throw dinners with sixteen courses and a seating plan. You're also generous and tolerant: you would rather win people over than knock them over, and you remember everyone's name. You simply can't understand why a small, argumentative neighbour would turn down such a nice offer."
+  ],
+  "best": "You build the systems that hold a life together: the road, the post, the calendar, the budget, the group chat that actually works. You're the boss who lets people be themselves, and the host who makes strangers feel at home. Twenty-five centuries later, a post office in New York still has your messengers' motto carved over the door.",
+  "worst": "You take every small \"no\" as an insult to the whole system. You overreact, you send far too many people to deal with a minor problem, and on at least one occasion you've tried to punish the weather. You also believe size wins every argument, and the small, stubborn people of the world keep proving you wrong.",
+  "love": [
+    "You court like an emperor: lavishly, patiently, with a present for every member of the family. You want a partner to share your house, your table and your enormous plans, and you're happy to adapt to their customs, as long as it's in the palace you built.",
+    "Your weakness is that you can't bear being turned down. One small \"no\" from the person you want, and suddenly you're sending an army. Let some people stay independent. They'll like you more for it."
+  ],
+  "friends": "You have friends in twenty provinces and you know all their birthdays. You keep in touch through an extremely efficient system of messengers. Your friends adore you and occasionally feel a little managed.",
+  "work": "You run operations, and the operation runs. You split the job into twenty regions, give each one a manager, and give each manager a second person who reports on them. Things get done, on time, in every language. You're less good with the one stubborn client who won't sign.",
+  "money": "You were one of the first to put your king on a gold coin, and your accountants have accountants. You collect what's owed and spend it on palaces, gardens and parties. In fact, you invented the word for a walled garden, and it's paradise.",
+  "open": "It's 500 BC, and you rule from the Indus to the Aegean, the largest empire the world has ever seen. Your king, Darius, is building a new palace at Persepolis, where nations from all over the world bring him presents, and the walls show them doing it. A canal you dug is about to join the Nile to the Red Sea. Next year a few Greek cities on your western coast will rebel, and a small city called Athens will send ships to help them.",
+  "openYou": "You've built a life so big and so well run that other people move into it: the family, the team, the friends who call when something needs organising. You're at your peak, and you're about to be tested by someone very small.",
+  "how": [
+    "Fifty years ago you were a small kingdom in the south of Iran, paying tribute to the Medes. Then Cyrus the Great took the Medes, then the richest king on earth, Croesus of Lydia, and then Babylon, almost without a fight, in 539. He let the exiled Jews go home and rebuild their temple, and he had it written down that everyone could keep their gods. His son took Egypt.",
+    "Then came a messy year. The son died, someone who may or may not have been his brother took the throne, and Darius, a distant relative, killed him and spent a year fighting rebellions, nineteen battles in all. Then he carved the whole story into a cliff in three languages so nobody could argue. Since then he has organised everything: provinces, taxes, coins, roads and a standard weight. The empire runs."
+  ],
+  "howYou": "You came from a small place and grew by being generous and organised rather than cruel. You let people stay who they are, and that's why they stay. Remember it. It's about to matter.",
+  "around": "Egypt, Babylon and Lydia are the people you've already brought on board, who mostly like the arrangement and occasionally test it. The Phoenician fleets are the freelancers who'll work for anyone and currently work for you. The Scythians are the wild friends at the edges you can never quite manage. The Greeks are the small, argumentative neighbours who hate each other more than they hate you. Athens is the one who asked to join and then pretended it hadn't, and Sparta is the one who sends you rude messages and doesn't care what you think.",
+  "life": [
+    "If you're Persia this year, it looks like this. Everything is running: the house, the job, the family calendar, the group trip. People rely on you, and you like it. Then someone small says no: a teenager, a junior colleague, a neighbour, a friend who won't come to the thing you planned. And you feel it far more than you should.",
+    "That's the crossroads: shrug, or send an army. Sending an army means escalating, turning one no into a campaign and getting your whole network involved. Shrugging means letting one stubborn person be stubborn. This year, when it happens, wait a day before you answer. Then shrug."
+  ],
+  "next": [
+    "You built a system so good that other people copied it: the roads, the post, the habit of letting people keep their own gods. That is your real legacy. The lesson is that great powers often spend their strength on the small, stubborn ones who will not join, and that one war with a little rival can decide how the world remembers you.",
+    "Watch out for treating a small slight as a matter of honour, for sending a bigger force when the first one fails, and for giving a rival the story they need to become your opposite."
+  ]
+};
+R.chinanow = {
+  "strengths": [
+    "Patience",
+    "Speed",
+    "Discipline",
+    "Long memory"
+  ],
+  "flaws": [
+    "Control",
+    "Saves face first",
+    "Builds before it asks",
+    "Some words don't get through"
+  ],
+  "lucky": "A long-term plan",
+  "avoid": "Spontaneity",
+  "sign": [
+    "China nowadays is the sign of the person who was underestimated for a very long time and kept a list. You worked twice as hard as everyone else for forty years, without complaining, and while they were busy giving you advice, you quietly got better than them at the thing they were advising you on. You now have opinions, and you would like them taken seriously.",
+    "You think long. You have a plan for this year, a plan for the next five years and a vague but firm idea about the next hundred. You're polite, careful and very hard to read, and you would rather win slowly than lose face quickly. You also build at a frightening speed: by the time your friends have chosen a kitchen, you've finished the house, the street and a railway station."
+  ],
+  "best": "You get things done. When everyone else is still debating, you've already laid the track, trained the people and opened the station, on time. You lift your whole family with you, and you remember where you came from. Give you a hard problem and twenty years, and you come back with a solution that's cheaper and better than anyone thought possible.",
+  "worst": "You find it very hard to hear criticism, so you arrange things so that you hear less of it. You build first and ask later, and there are a few empty towers in your life you'd rather not discuss. You keep a close eye on everyone around you, for their own good, and you never quite forget an insult, even one from 1842.",
+  "love": [
+    "You court with patience and a plan. You don't rush, you don't make scenes, and you'll wait years for the right moment. Your partner's parents love you, because you turn up with the right gift and a stable job. You're loyal, serious and quietly very romantic, in a way that involves spreadsheets.",
+    "Your problem is control. You want to know where things are going, and you'd rather not leave anything to chance, including your partner's evenings. Leave some room for spontaneity. Love isn't a five-year plan, though in your case it might be the fifteenth."
+  ],
+  "friends": "You have a small inner circle you trust completely and a very large outer circle you keep happy with dinners and favours. You lend money to friends generously, and then remember exactly what they owe you. Your oldest friend used to be your teacher, and you've overtaken them, which neither of you mentions.",
+  "work": "At work you're the person who copies the best idea in the room, fixes it, scales it and sells it to the room. You built your career on long hours and a very long view. Your weakness is the boss who can't be contradicted, which, increasingly, is you.",
+  "money": "You save more than anyone you know, you've put most of it into property, and the property market has been looking at you strangely for a few years now. You lend to half your neighbours, you hold a lot of your rival's debt, and you would like everyone to start paying you in your own currency.",
+  "open": "It's 2026, and your fifteenth five-year plan has just begun. You make most of the world's solar panels, most of its batteries and more electric cars than anyone else. At last year's New Year gala, a row of robots did a folk dance with handkerchiefs. You have your own space station and you've brought back rocks from the far side of the moon. Your population has fallen for the fourth year running, and many of your young people have decided to lie flat.",
+  "openYou": "You've finally finished the big thing you've been building for twenty years, and it's genuinely impressive: the career, the house, the reputation. You can make robots dance. And the people you built it for, your kids, your team, your partner, are exhausted and would mostly like a nap.",
+  "how": [
+    "You were a great civilisation for three thousand years, then a humiliated one for a century, from the Opium Wars to the Japanese invasion. In 1949 the Communists won the civil war and declared a new republic, and the first thirty years brought land reform, rapid industry and two catastrophes the history books at home handle carefully: the Great Leap Forward and the Cultural Revolution.",
+    "In 1978 Deng Xiaoping opened up. You let farmers sell their surplus, built special economic zones, and turned a fishing village called Shenzhen into a city of seventeen million. For forty years you grew faster than any large economy in history, and lifted around eight hundred million people out of poverty. You hosted the Olympics in 2008. Since 2012 you've had one very strong leader, and you've become more confident and more closed at the same time."
+  ],
+  "howYou": "You had a hard start and one decade you don't talk about, and somewhere in there you decided: never again. Since then you've worked harder than anyone you know. That drive is the reason you're here. It's also the reason you can't switch it off on holiday.",
+  "around": "America, with its tariffs and its chip bans, is your biggest client and your worst argument: the colleague you can't work without, who changes the terms every Friday afternoon. Russia, your partner \"with no limits\", is the friend who turns up with problems and sells you cheap petrol. Europe is the in-laws: they love your presents and then complain about how you made them, with tariffs. Your neighbours around the South China Sea are the people next door watching your new extension with alarm. India is the other big sibling, the one who has never trusted you. Taiwan is the subject you can't bring up at dinner. And half the Global South has borrowed money from you, which is lovely until you need it back.",
+  "life": [
+    "If you're China this year, it probably looks like this. The promotion came, and the next one isn't coming as fast. The flat you stretched for is worth less than you paid. Your parents need more of your time. The young people at work won't do the hours you did, and they've told you so, politely. All your life you've solved problems by working harder, and this is the first year that's stopped working.",
+    "That's the crossroads: open up or lock down. Opening up means letting the people around you say what they actually think, including about you, and spending on people instead of property. Locking down means more control, more hours and more plan. This year, try the first one once: ask someone who works for you what you're getting wrong, and don't punish the answer."
+  ],
+  "next": [
+    "Nobody knows how your story ends, which is a privilege. The lesson from great powers in general is that they rarely fall because a rival outworks them. They stumble when they stop listening to the people at the bottom and start believing their own reports.",
+    "Watch out for growth that only looks good from the top, for neighbours who grow nervous at your pace, and for mistaking silence for agreement."
+  ]
+};
+R.aztec = {
+  "strengths": [
+    "Vision",
+    "Discipline",
+    "Craft",
+    "Spectacle"
+  ],
+  "flaws": [
+    "Collects enemies",
+    "Takes, never gives back",
+    "Trusts the omens",
+    "Can't say no to a guest"
+  ],
+  "lucky": "An eagle on a cactus",
+  "avoid": "Strangers bearing gifts",
+  "sign": [
+    "The Aztecs are the sign of the person who started with nothing and built a palace in a swamp. You arrived late to the party, with no land and no friends, on an island that nobody else wanted, and in two hundred years you turned it into the most spectacular city on the continent. You are proud of that, with reason, and you'd like everyone to say so out loud, regularly.",
+    "You're intense, disciplined and deeply aesthetic. You have rituals for everything, and your calendar is the most important object in your home. You wear feathers on special occasions. You're generous to your own people and very demanding of everyone else, and you keep a detailed list of who owes you what, which is everybody."
+  ],
+  "best": "You turn bad land into gardens. Give you a swamp and you'll build floating fields, aqueducts, canals and a market with sixty thousand people a day. You're a brilliant organiser, a gifted artist and a fierce defender of your own. When you put on a ceremony, nobody who sees it ever forgets it.",
+  "worst": "You take and take and never give anything back, and you're surprised when the people around you are quietly waiting for someone to stand up to you. You read too much into signs. You treat guests with such lavish courtesy that you let in the wrong ones, and once they're in your father's old room you can't bring yourself to ask them to leave.",
+  "love": [
+    "You court in grand gestures: feathers, gold, flowers and a speech. You want a partner who'll be part of something huge with you, and you expect devotion, regularly, with ceremony. You're passionate and proud and you love the way you build things: in a straight line, toward the sky.",
+    "Your weakness is that you ask a lot and give back in kind but not in freedom. The people you love can start to feel like tributaries. Make sure your partner is an ally, not a province, and listen when they say they're tired."
+  ],
+  "friends": "You have exactly two real friends, the ones you started with, and a very large number of people who send you presents because they're afraid not to. You throw spectacular parties. The guests come. They talk about you on the way home.",
+  "work": "At work you're the one who turned the worst site in the portfolio into the flagship. You're superb at building and at running the show, and you take a cut of everything everyone else does. People are productive under you. Some of them have started to look at the job ads.",
+  "money": "Your money grows on trees: cacao beans, which you spend and drink. You collect tribute from hundreds of towns, in cloth, feathers, jade and food, and you keep the receipts painted in books. You're very rich. You have never once considered what happens when the people paying stop.",
+  "open": "It's the eighth of November 1519, and you are standing on the great causeway into Tenochtitlan, the city on the lake, to meet a stranger. He arrived on your coast in the spring with a few hundred men, sixteen horses, cannon, and a translator who speaks your language better than he does. You've sent him gold to go away. He came anyway. Now Moctezuma steps down from his litter, greets him with flowers, and gives him a palace to stay in.",
+  "openYou": "Someone new has turned up in your life with a different offer, and you've done the polite thing and invited them in. You're not sure what they want. The people around you worked it out faster than you did.",
+  "how": [
+    "Two hundred years ago you were a wandering people with a prophecy. Your god told you to settle where you found an eagle on a cactus, and you found it on a muddy island in a lake that nobody wanted. In 1428 you joined with two neighbouring cities, beat the regional power, and started taking tribute from everyone around you.",
+    "In ninety years you built an empire of hundreds of towns and a capital of around two hundred thousand people, bigger than any city in Spain. You made fields that float, an aqueduct from the hills, a zoo, an aviary and a market that astonished the Spanish. You fought regular \"flower wars\" with your neighbours, by appointment, to take captives. You won almost everything. That's partly the problem."
+  ],
+  "howYou": "You came from nowhere, built something extraordinary on terrible ground, and got there by taking from everyone around you. It worked, and you're impressive. You also have a long list of people who'd be quietly pleased to see you fall.",
+  "around": "Tlaxcala is the rival you never beat, who has just made friends with the newcomer. The Totonacs are the people you took for granted, and they were the first to switch sides. The Tarascans are the old competitor who once beat you and won't help now. Texcoco, your oldest ally, is busy with its own family fight. And Cortés is the new hire, the new partner or the new neighbour who has worked out who resents you in about three months.",
+  "life": [
+    "If you're the Aztecs this year, it looks like this. You built your life fast, on willpower, and you've been taking a lot from the people around you without giving much back: favours, time, attention, credit. It worked because they were afraid to say no. Then someone new arrives with a better offer for them: a new job, a new friend, a new partner, a new boss. Suddenly all that quiet resentment has somewhere to go.",
+    "That's the crossroads, and it isn't about the newcomer. It's about the people you've been taking from. This year, before they find out they have a choice, go to two of them, say thank you, and give something back without being asked. And if a guest makes you uneasy, you're allowed to ask them to leave."
+  ],
+  "next": [
+    "You came from nothing and built a city on a lake, and it still lies under one of the largest cities in the world. The lesson is that power held together by fear turns every neighbour into a possible ally of the next stranger. Strength without friends lasts until someone offers the others a way out.",
+    "Watch out for neighbours with old grievances, for inviting a stranger into the heart of your house before you know what they want, and for the threats you cannot see, which can be worse than the ones you can."
+  ]
+};
+R.dutch = {
+  "strengths": [
+    "Enterprise",
+    "Thrift",
+    "Tolerance",
+    "Ingenuity"
+  ],
+  "flaws": [
+    "Speculates",
+    "Says exactly what it thinks",
+    "Rich but pretends not to be",
+    "Can't resist a hot tip"
+  ],
+  "lucky": "A strong west wind",
+  "avoid": "Anything that's gone up three months in a row",
+  "sign": [
+    "The Dutch are the sign of the person who is rich, practical and slightly embarrassed about it. You started with a small, damp, flat place that kept trying to become sea, and you argued with the sea until it gave you the land. You've applied the same approach to everything since. You're tolerant of almost anything except waste, and you'll tell anyone exactly what you think of them, kindly, to their face.",
+    "You're sober, frugal and very, very good with money. You wear black. Your house is narrow and spotless and has very large windows with no curtains, so everyone can see you've got nothing to hide. Then a friend tells you about an amazing opportunity, and you put your entire savings into a flower."
+  ],
+  "best": "You invent the tools other people use for centuries: the company with shareholders, the stock exchange, the modern map, the freedom of the seas. You let anybody in, Jews, Huguenots, philosophers, heretics, as long as they work hard. You turn a swamp into the richest place on earth and paint it beautifully while you do.",
+  "worst": "You get carried away. Sensible, hard-headed you, who checks every receipt, has occasional fits of collective madness in which you pay ten years' wages for something because everyone else is. You're also a bit smug, and you have a habit of turning up at someone else's coast with a fort and a contract.",
+  "love": [
+    "You love practically. You want a partner who's an equal, who pays their half, has their own opinions and tells you to your face when you're wrong. You don't do drama or jealousy. You'd much rather plan your future together over a nice spreadsheet and an early dinner.",
+    "Your weakness is that you can fall head over heels for a speculation. Every so often you fall for someone because everyone says they're amazing, you invest everything, and then one morning there are no buyers. Keep half your heart in a savings account."
+  ],
+  "friends": "Your friends are business partners and your business partners become friends. You're the one who organises the group trip, splits the bill to the cent and makes sure everyone's insured. You fall out with friends over principles, never over money, because the money is always settled.",
+  "work": "You founded the company, wrote the contract, sold shares to your neighbours and built a global supply chain before anyone had invented the term. You're relentless, efficient and very hard to compete with. You'll have to accept that, from the outside, it sometimes looks like piracy with paperwork.",
+  "money": "You save, you invest, you diversify, and you never buy anything you can't explain. Except, once a decade, you hear a hot tip in a pub and put your house on it. Your accountant knows. Your accountant was there.",
+  "open": "It's the first week of February 1637, in a tavern in Haarlem. A bulb of the Semper Augustus tulip has recently been sold for more than a canal house in Amsterdam. Today the auctioneer offers a lot, and for the first time, nobody bids. Within days, all over the country, the people who promised to buy bulbs in the spring are trying to find a way out. In June, a Frenchman in Leiden publishes a book that says \"I think, therefore I am.\"",
+  "openYou": "You're the sensible one, and you got swept up anyway: the flat that doubled, the shares, the coins, the friend's startup, the thing everyone at dinner was talking about. This is the week the music stops, and you're about to find out who was sitting on a chair.",
+  "how": [
+    "Seventy years ago you were a set of rich, rainy provinces belonging to the king of Spain. He sent soldiers to burn heretics and collect taxes, and in 1568 you rebelled. The war has now lasted nearly seventy years, and you've used it to become the richest country in Europe.",
+    "You built a fleet, took over Europe's shipping and, in 1602, founded the Dutch East India Company, the first company with shares anyone could buy, and a stock exchange to buy them on. The company can raise armies, make treaties and mint coins, and it has taken the spice islands from the Portuguese. You've founded a town called New Amsterdam on an island called Manhattan. You welcome refugees, publish books others ban, and paint everything."
+  ],
+  "howYou": "You built your money the boring way: working, saving, doing the cold, wet jobs nobody else would. That part is real, and it doesn't disappear when the bubble does. The ships are still yours.",
+  "around": "Spain is the old boss you walked out on seventy years ago and are still fighting in court, and you're winning by simply outlasting them. This autumn you even get your old office back, at Breda. France is the friend who takes your side because you hate the same person, which is a kind of loyalty. England is your cousin, your rival and your best customer, sometimes in the same afternoon. Portugal is the competitor having a bad decade, and you're quietly poaching its clients, including a large piece of Brazil. Germany is the neighbour whose house is on fire, the Thirty Years' War, and its best people and its money keep moving in with you.",
+  "life": [
+    "If you're the Dutch this year, it looks like this. Everything you own has gone up: your flat, your savings, a side project, a few coins you couldn't explain to your mother. You're rich on paper, so is everyone you know, and every dinner comes with a new tip. Then one morning there are no buyers, and the group chat goes very quiet.",
+    "Here's the good news: historians now think the tulip crash barely dented the Dutch economy. The bulbs crashed and the ships kept sailing. So this year, make two lists. The first is what you own because it makes something: your skills, your job, your business, your friendships. Those are your ships. The second is what you own because everyone else is buying it. Those are tulips. Sell some tulips."
+  ],
+  "next": [
+    "You are practical, inventive and brave enough to argue with the sea, and you usually win. The lesson is that small, clever powers survive their own manias, as long as they never bet the core on them. Keep the speculation for things you can afford to lose.",
+    "Watch out for prices that make no sense, for outposts spread so thin that bigger neighbours can pick them off, and for the year when everyone comes at you at once. Know where your dykes are."
+  ]
+};
+R.mali = {
+  "strengths": [
+    "Generosity",
+    "Faith",
+    "Learning",
+    "Presence"
+  ],
+  "flaws": [
+    "Overspends",
+    "Has to make an entrance",
+    "Forgets the exchange rate",
+    "Can't travel light"
+  ],
+  "lucky": "A full caravan",
+  "avoid": "Checking the exchange rate",
+  "sign": [
+    "Mali is the sign of the person who's richer than anyone realises, until they go on holiday. You don't talk about money. You don't need to. You have deep roots, a family story people sing about at weddings, and a calm confidence that comes from sitting on the world's biggest gold supply. And then, once in your life, you make an entrance that nobody forgets.",
+    "You're generous to a fault, devout, curious and fond of a good story, especially about yourself. You'd rather give a gift than receive one, and you give big. You have a library, an architect, and a group of friends whose entire job is remembering how great your grandparents were."
+  ],
+  "best": "You turn wealth into culture. Where other people buy yachts, you build a mosque out of earth and wood that's still standing, and a city of libraries and scholars at the edge of the desert. You give freely and you bring knowledge home. You make sure everyone you pass on the road leaves richer than they were.",
+  "worst": "You spend without counting, and you assume the gold will keep coming. You give so much at once that you ruin the very market you're spending in, and then you have to borrow on the way home, at a terrible rate, from the people you just tipped. You also need to make an entrance, every time, and the entrances are getting expensive.",
+  "love": [
+    "You love with gifts. You'll fly your partner somewhere spectacular, cover them in gold and introduce them to everyone you know, and the griots will write a song. You're devoted, faithful and serious about family, and you want a partner who shares your values and won't flinch at the size of the caravan.",
+    "The trouble is that grand gestures can drown out the small ones. Your partner doesn't need the camels every week. Sometimes they need you to stay home, without an entourage, and ask about their day."
+  ],
+  "friends": "Your friends are scholars, artists and storytellers, and you pay for all of them. You're the one who hosts, who treats, who brings everyone along. You collect friends in every city you visit, and they all remember you, mainly because of the tip.",
+  "work": "You run an old, profitable business that controls a supply everyone needs: gold in, salt out, everything taxed on the way through. It's not flashy, until you decide to do a launch. Then it's the most talked-about launch in history.",
+  "money": "You have more gold than anyone alive and you don't keep a close eye on it. You spend on mosques, schools, gifts and people. Every so often you discover you've spent so much that you have to borrow, which surprises you every time.",
+  "open": "It's July 1324, and you're arriving in Cairo on the way to Mecca, with thousands of people and dozens of camels carrying gold. Your king, Mansa Musa, gives it away in the streets, to officials, to the poor, to anyone. Within weeks the price of gold in Cairo collapses, and a writer twelve years later says it still hasn't recovered. The sultan of Egypt invites you to bow to him. You refuse, politely, and then agree to bow to God instead.",
+  "openYou": "You've just made the big gesture, the trip, the wedding, the launch, the gift, and now everyone is talking about you. It felt wonderful. Your bank account is starting to feel it too.",
+  "how": [
+    "A century ago you were a small Mandinka kingdom on the upper Niger. A prince called Sundiata Keita, who couldn't walk as a child, defeated the tyrant who ruled the region in 1235 and founded the empire. The griots have sung the story ever since, and they'll sing it for another eight hundred years.",
+    "You grew rich because you sat between the gold mines in the south and the salt mines of the Sahara, and everyone who traded the one for the other paid you. Your previous king, Abu Bakr, wanted to see what was on the other side of the ocean, sailed off with two thousand boats, and never came back, which is how Mansa Musa got the job. He now rules from the Atlantic coast to the cities of the middle Niger."
+  ],
+  "howYou": "You come from a family with a great story and a reliable income, and you've always been quietly well off. You got here because someone before you took a huge risk, sailed off and never came back, and the job fell to you. You know how quickly it can all go.",
+  "around": "The sultan in Cairo is the most powerful person you know, who has just found out how rich you are and would like you to bow. The Saharan traders are the middlemen who run your logistics and take their cut. Gao is the junior you've just promoted, who'll want your job one day. Morocco is the acquaintance who has suddenly started sending invitations. And Europe is the whole crowd that has never heard of you and is about to start asking where the money came from.",
+  "life": [
+    "If you're Mali this year, it looks like this. You've just gone viral: one trip, one big gesture, one moment of generosity, and now everyone knows your name and roughly what you're worth. People who never noticed you are suddenly very friendly, your phone is full of invitations, and somebody has already asked to borrow money.",
+    "That's the crossroads: what you do with the attention. You can keep throwing gold off the camels, or you can bring the architect home and build something that lasts. This year, take what you'd spend on the next big gesture and put it into one thing that will still be there in ten years: a skill, a home, a business, a library of your own."
+  ],
+  "next": [
+    "You are richer than anyone realised, and the learning and generosity you invest in will outlast your empire by centuries. The lesson is that a grand display draws the world's attention, and not all of it is friendly. The libraries last. The spectacle mostly tells other people where the gold is.",
+    "Watch out for entrances that advertise what you have, for giving so freely that you unsettle the people who depend on you, and for the quieter neighbour you taught to dream big."
+  ]
+};
+R.athens = {
+  "strengths": [
+    "Brilliance",
+    "Curiosity",
+    "Eloquence",
+    "Courage"
+  ],
+  "flaws": [
+    "Talks too much",
+    "Treats allies as an audience",
+    "Spends other people's money",
+    "Exiles its best people"
+  ],
+  "lucky": "An olive tree",
+  "avoid": "Sicily",
+  "sign": [
+    "Athens is the sign of the person who invented the thing everyone does now, and won't let them forget it. You're brilliant, curious, funny and impossible. You'll argue about anything, with anyone, in public, for hours, and you're right about half of it. You think democracy means everyone gets a say, and you'd like to have yours first.",
+    "You love beauty, ideas and a good party with philosophy at the end. Your friends are writers, sculptors and people who ask annoying questions. You're also a bit of a snob about anyone from outside your neighbourhood, and you once voted to exile a friend because you were sick of hearing how good he was."
+  ],
+  "best": "You invent things that last forever: democracy, theatre, philosophy, history as a subject. You're brave when it counts. You once abandoned your whole city to an invader rather than surrender, and won. At your best you make everyone around you think harder and live more freely.",
+  "worst": "You treat your friends' money as your own and their loyalty as permanent. You get carried away by your own speeches. You vote for the exciting option every time, and you have a terrible habit of putting your best people on trial for being too good.",
+  "love": [
+    "You seduce with words. You'll talk for hours, about everything, and by the end they're in love with your mind. You want a partner who argues back and sometimes wins. Anyone who doesn't bores you.",
+    "Your problem is that you think love is a debate. Not every disagreement needs a vote, and not every feeling needs a speech. Sometimes your partner wants you to stop talking and listen, which for you is the hardest thing in the world."
+  ],
+  "friends": "Your friends are the cleverest people you know, and you all meet in the same square to argue every evening. You make allies easily and lose them slowly, mostly by forgetting they're allies and treating them as an audience.",
+  "work": "You're the ideas person: the founder with the vision, the brilliant pitch and the beautiful office. Your team adores you and finds you exhausting. You're superb at launching and terrible at noticing when the investors' money has become your money.",
+  "money": "You have a silver mine, a navy, and a common fund your friends paid into, which you've spent on a temple. You think that's fine because the temple is beautiful. It is beautiful. It's also theirs.",
+  "open": "It's the spring of 431 BC, and Sparta has just invaded. Pericles has told everyone in the countryside to move inside the city walls and watch the Spartans burn their farms, because the navy will win the war. The Parthenon is finished, gleaming, and paid for with the allies' money. This year Euripides puts on <i>Medea</i>, Socrates is in the market annoying people, and in the winter Pericles will give a funeral speech about how wonderful you are that people will still be quoting in 2,500 years.",
+  "openYou": "You're at your most brilliant and your most annoying, at the same time. You've got the best ideas in the room, the nicest flat and the cleverest friends, and you've just started a fight you're sure you can win from your sofa.",
+  "how": [
+    "Seventy years ago you were one Greek city among many, and you'd just invented democracy: every free man could vote, speak and serve. In 490 you beat the Persians at Marathon. In 480 you abandoned your city to them, watched it burn from the island of Salamis, and then beat their fleet anyway.",
+    "Afterwards the islands and coastal cities joined you in a league against Persia, with a shared treasury on the island of Delos. In 454 you moved the treasury to Athens, started deciding how to spend it, and spent a fair bit on the Parthenon. The allies quietly call it an empire now. Sparta has watched you grow and decided it can't live with it. Thucydides, who is here and taking notes, will say that the war happened because of your rise and the fear it caused in Sparta. Political scientists now call that the Thucydides Trap."
+  ],
+  "howYou": "You've been brilliant since you were young, and it's carried you. You were generous to your friends once, then started treating their money as yours. They've noticed. So has your biggest rival.",
+  "around": "Sparta is the rival who works out every morning, doesn't read, and has finally decided you're too much. The allies in your league are the friends who chipped into a shared holiday fund that you've been spending on your own house. Corinth is the frenemy who's been stirring things up with Sparta behind your back. Persia is the ex you beat, now watching from a distance and ready to fund whoever's losing. And Pericles is your best friend, the calm, brilliant one with the plan, and his plan is about to meet a plague.",
+  "life": [
+    "If you're Athens this year, it looks like this. You're at the top of your game: the clever job, the beautiful flat, the friends who are all writers and philosophers. You've been using other people's goodwill to pay for some of it, and you've talked yourself into a big fight with someone who has none of your gifts and all of the stamina. You think you'll win by staying in and being smart.",
+    "That's the crossroads: brilliance or wisdom. Brilliance says you're right, so keep arguing. Wisdom says pay your friends back, make peace with the rival, and never make a plan that assumes nothing will go wrong, because something always does. This year, give back one thing you've borrowed, and lose one argument on purpose."
+  ],
+  "next": [
+    "You invented the things everyone else now does, and people will be reading you for thousands of years. The lesson is that brilliant, argumentative places are at their most dangerous when a crowd gets excited about one big expedition. Open societies win the long game of ideas and lose the short games of pride.",
+    "Watch out for ambitious adventures far from home, for paying for your monuments with your friends' money, and for votes taken in anger that you will want to reverse the next morning."
+  ]
+};
+R.usanow = {
+  "strengths": [
+    "Reinvention",
+    "Energy",
+    "Generosity",
+    "Nerve"
+  ],
+  "flaws": [
+    "Fights itself",
+    "Treats friends as customers",
+    "Nostalgia",
+    "Can't hear the other half"
+  ],
+  "lucky": "A swing state",
+  "avoid": "Thanksgiving dinner",
+  "sign": [
+    "America nowadays is the sign of the person turning a big age who has decided the best years are behind them, or ahead of them, depending on which half of them you ask. You were the life of the party for eighty years. Now you're the one at the end of the table who brings up the old days, the old friends and the bill.",
+    "You're loud, generous, funny, wounded and very online. You love hard and you hold a grudge harder. Half of you wants to build a wall, the other half wants to build a support group, and both halves have started a podcast about the other one."
+  ],
+  "best": "You reinvent yourself better than anyone alive. When you get serious, you can still build anything, fund anything and get millions of people behind a crazy idea. You're the friend who turns up in a crisis with a truck, a plan and the money, and you've done it for the whole street more than once.",
+  "worst": "You can't stop fighting yourself. You've split into two people with two sets of facts, and you spend so much energy arguing with your other half that you forget the neighbours are watching. You treat old friends like customers, you want the house next door, and every two years you tell everyone, on both sides, that this is the most important election of your life.",
+  "love": [
+    "You love like a fireworks display: loud, enormous and in your own colours. You're passionate and devoted, and you need to be told you're great, often. You'd give your partner anything, including unsolicited advice.",
+    "Your problem is that you're in two relationships at once, with two people who can't stand each other, and both of them are you. Your partner never knows which one will be home tonight. Use one voice in the kitchen, and keep the debate for the group chat."
+  ],
+  "friends": "Your friends are split into two group chats, and you've muted the other one. You've known your best friends for eighty years, and lately you've started sending them invoices. They still love you. They're also looking at flights elsewhere.",
+  "work": "You're the founder of the company everybody uses, now in a boardroom war with yourself. One faction wants to cut everything and move fast. The other wants a committee to review the cuts. Both send all-staff emails. The product is still the best in the world, which is the only reason the customers haven't left.",
+  "money": "You earn more than anyone and borrow even more, in your own currency, from people who keep lending because you're you. You've decided the problem is that the neighbours aren't paying their share, which is half right. Your debt is now bigger than your whole economy, and both halves voted for it.",
+  "open": "It's 2026, and on the Fourth of July you turn 250. You're co-hosting the World Cup with Canada and Mexico, the two neighbours you've spent the past year putting tariffs on. Your president is serving a second, non-consecutive term, which has happened only once before. Last autumn your government shut down for six weeks, the longest ever. In November everyone votes again, and both halves are sure that this time the country's survival depends on it.",
+  "openYou": "You're turning a big age this year, and you're throwing an enormous party while not speaking to half the family. Everyone's coming. Nobody agrees on the seating plan.",
+  "how": [
+    "You started in 1776 as thirteen colonies who'd had enough of a king, wrote down the most quoted promise in political history, and spent the next two centuries arguing about who it applied to. You fought a civil war over it, then two world wars. You built the post-war order, won the Cold War, and in 1991 you were the only superpower left, which is another card in this deck.",
+    "Since then: 9/11, two long wars, the 2008 crash, a phone in every hand and a feed in every phone. Your politics split into two teams with two sets of news, two sets of facts and, increasingly, two sets of shops. In 2020 one half decided the election had been stolen. In 2024 the other half noticed a bit late that its candidate was eighty-one, swapped him out in July, and lost anyway. Now the first half is back in charge, moving fast and renaming things, and the second half is holding a lot of meetings about what went wrong."
+  ],
+  "howYou": "You started with a big promise and you've spent your whole life arguing about what it meant. You've been the hero and you've been the problem, sometimes in the same decade. Right now the argument is inside you: two versions of you, each sure the other is ruining everything.",
+  "around": "Europe is the group of old friends you've started charging for dinner, who are now reading the small print. Canada and Mexico are the neighbours whose rent you've just raised, and you're throwing a party with them this summer. China is your best customer and your worst argument. Russia is the ex everyone thinks you're too soft on, or too hard on, depending on which half you ask. Greenland is the house next door you keep offering to buy, which isn't for sale. And Britain is the friend who still texts \"are we OK?\" after every headline.",
+  "life": [
+    "If you're America this year, it looks like this. You still have the biggest house on the street, the best-paid job and the loudest voice in the group chat. But you're nostalgic for a version of yourself that one half of you thinks was great and the other half thinks was the problem. You've fallen out with old friends over money, you have two news apps that tell you opposite things, and Thanksgiving now requires a security plan.",
+    "That's the crossroads: which of your two selves writes the next chapter, and whether they can share a house. This year, find one person on the other side of your own argument, a relative, a neighbour, an old friend, and have dinner with them without discussing it. Then call one old ally who keeps texting \"are we OK?\" and give an honest answer."
+  ],
+  "next": [
+    "You have reinvented yourself before, after the Civil War, after the Depression, after Vietnam, and every time somebody said it was over. The lesson from great powers in general is that they rarely lose to a single rival. They wear themselves out arguing with themselves while their friends drift away.",
+    "Watch out for quarrels with your closest neighbours, for half of the house refusing to speak to the other half, and for forgetting that your best years have always come from letting new people in."
+  ]
+};
+R.dacia = {
+  "strengths": [
+    "Pride",
+    "Endurance",
+    "Loyalty",
+    "Cunning"
+  ],
+  "flaws": [
+    "Stubborn",
+    "Hides the treasure",
+    "Picks fights with giants",
+    "Won't fold"
+  ],
+  "lucky": "A mountain pass",
+  "avoid": "Bridges",
+  "sign": [
+    "Dacia is the sign of the person who lives up a mountain with their gold and their principles and doesn't want visitors. You don't start fights, but you finish them, and you're very proud that the biggest power in the world once paid you to stop. You've told that story at every family gathering for nineteen hundred years.",
+    "You're proud, tough, loyal and much cleverer than people from the city assume. You know every path in your hills, every spring and every hiding place. You're suspicious of anyone who arrives with a bridge, and you'd rather lose everything than be led through someone else's capital as a trophy."
+  ],
+  "best": "You're the hardest person in the room to push around. You defend what's yours with brains and courage, and once you made the most powerful empire on earth pay you to leave you alone. You're loyal to your people and your land, and even when you lose, you lose in a way they write songs about, and build columns about.",
+  "worst": "You don't know when to fold. You take your opponent's money cheerfully and then act surprised when they come back angry. You hide things from the people closest to you, and the one person who knows where the treasure is will eventually tell. And you'd rather lose everything than lose face.",
+  "love": [
+    "You're hard to win and impossible to forget. You live up a mountain, behind walls, with your principles, and anyone who wants you has to cross a river and build a bridge. Once they're in, you're loyal for life, fiercely, like a wolf.",
+    "Your problem is pride. You'd rather end it than admit you need someone, and you've walked away from good things to avoid looking weak. Let someone help. Accepting a bridge isn't surrender."
+  ],
+  "friends": "You have a few friends, very old and very loyal, up in the mountains, and a lot of acquaintances who'll help you from a safe distance. You remember every slight for nineteen centuries and you bring it up at weddings.",
+  "work": "You're the small, stubborn company that once beat the giant and made it sign a licensing deal. You're proud of it, rightly. Now the giant has a new CEO and a much better lawyer, and you're still running on the same story.",
+  "money": "You've got gold in the hills, more than you let on, and you keep it in a hiding place only one person knows. You once took a big payment from your rival and spent it on walls. People will be digging for your treasure for two thousand years.",
+  "open": "It's the summer of 106, in the mountains of Transylvania. Trajan's legions have crossed the Danube on the longest bridge in the world, built for the purpose, and your capital, Sarmizegetusa, is surrounded. Your king, Decebalus, has buried the royal treasure under a river he diverted and then put back. One of his nobles knows where. Decebalus rides off into the forest, and he won't be taken alive.",
+  "openYou": "You're in the fight you can't win, against someone much bigger, and you've known it for a while. This year the question isn't whether you win. It's what you keep.",
+  "how": [
+    "You were the Getae and the Dacians, the tribes of the Carpathians and the lower Danube, famous for courage and for believing, according to Herodotus, that they couldn't die. A king called Burebista united you in the first century BC, and Julius Caesar was planning a war against him when both of them were assassinated, in the same year.",
+    "Under Decebalus you destroyed a Roman army and killed its general. In 89 the emperor Domitian made peace by paying you a yearly subsidy and lending you engineers, which you used to build better fortresses. Then a much tougher emperor, Trajan, decided this was humiliating. He invaded in 101 and won in 102. You broke the treaty, and he came back, with the bridge."
+  ],
+  "howYou": "You've always punched above your weight, and once, gloriously, the bigger side paid you to stop. You've been dining out on that story ever since, and you may have taken their money a bit too cheerfully.",
+  "around": "Rome is the huge company that once paid you to go away and has now decided to buy you out, whatever you say. Trajan is its new CEO, who takes everything personally and builds bridges, literally, to get to you. Your noble Bicilis is the friend who knows where you've hidden everything and is about to tell. The Sarmatian horsemen and the free Dacians in the north are the friends who'll help, but from a distance. And Apollodorus, the bridge-builder, is the consultant your rival hired, who is much better than yours.",
+  "life": [
+    "If you're Dacia this year, it looks like this. You've been fighting someone much bigger for years, and for a while you were winning: they even paid you to stop. Then they got a new boss, and the new boss doesn't negotiate. It might be a takeover at work, a landlord, a divorce, an illness, or a family business you can't save. You can feel the bridge being built.",
+    "That's the crossroads: not whether you win, but what you keep. Decebalus kept his pride and lost everything else. The Dacians who stayed kept the land, married the Romans, and two thousand years later their descendants still speak a Latin language in the same mountains and argue at dinner about whether they're Dacians or Romans. This year, if you can't win the fight, decide what you want to come out of it with: the people, the place, the language, the story. Protect that, and let the rest go."
+  ],
+  "next": [
+    "You are proud, independent and hard to move, and your identity outlasted everyone who came through your mountains. The lesson is that a small, proud power can hold off a giant for years and still lose when the giant comes back with a bridge. Courage buys time. Allies buy survival.",
+    "Watch out for relying on buried treasure to keep you safe, for signing treaties you do not mean to keep, and for standing alone when you could have stood with your neighbours."
+  ]
+};
+R.eunow = {
+  "strengths": [
+    "Patience",
+    "Fairness",
+    "Peacemaking",
+    "Standards"
+  ],
+  "flaws": [
+    "Slow",
+    "Lets one member block the rest",
+    "Rules before ideas",
+    "Leans on the big friend"
+  ],
+  "lucky": "A compromise at 4 a.m.",
+  "avoid": "Referendums",
+  "sign": [
+    "The EU is the sign of the person who chairs the residents' association and actually reads the minutes. You were born out of a terrible family fight, you decided it would never happen again, and you made sure of it by giving everyone a vote on everything. Nobody in your family has hit anyone in eighty years. Nobody has decided anything quickly either.",
+    "You're decent, patient, multilingual and extremely well regulated. You know where everything is, and there's a form for it. You value fairness, quality and a long lunch. You'd like to be taken seriously in the world, and you have a twelve-point strategy on how, with an annex."
+  ],
+  "best": "You keep the peace between people who hated each other for centuries, and you make it look boring, which is the whole trick. You set the standard: the rest of the world changes its chargers, its privacy settings and its cheese labels to match yours. You let people live, study and fall in love anywhere in the house without showing a passport.",
+  "worst": "You can't decide anything quickly, and you let one member hold everyone hostage for a favour. You produce rules faster than ideas, you hold a summit instead of making a plan, and you've relied on your big friend across the ocean to do the scary parts. Now he's busy, and you've discovered you've written a lot of strategies and built very few weapons.",
+  "love": [
+    "You love carefully, with consent, documentation and a cooling-off period. You're loyal and fair, you split everything properly, and you never forget an anniversary because it's in the shared calendar. You want a partner who'll commit to the long project, enlargement included.",
+    "Your problem is speed. By the time you've agreed internally that you're in love, your partner has moved to another country. Love sometimes needs a qualified majority, not unanimity. Say it before the summit."
+  ],
+  "friends": "You have twenty-six best friends and you all go on holiday together, which has never once been simple. There's the frugal one, the dramatic one, the one who threatens to veto the restaurant, and the ex who left in 2020 and still likes your photos.",
+  "work": "You sit on the most important committee in the building. You set the rules everyone else follows, often without noticing, and you're very good at it. You're less good at building the thing itself. Somewhere in your inbox is a report from a former central banker telling you to hurry up.",
+  "money": "You have a big shared pot, a shared currency and a lot of arguments about who pays in and who takes out. The frugal friends want receipts. The southern friends want solidarity. The eastern friends want the roads finished. And everyone agrees you should spend more on defence, as long as someone else pays.",
+  "open": "It's 2026, and there are twenty-seven of you. Bulgaria has just joined the euro, the twenty-first country to do so. You've promised to spend hundreds of billions on defence, because your oldest ally has started sending invoices. Ukraine and Moldova are in the waiting room. Every bottle in your shops has its cap tethered on, every phone charges from the same cable, and every website asks about cookies. One member is vetoing something again, and the Commission is writing a strategy about it.",
+  "openYou": "You're the reliable one who holds everybody together, and you're doing it with a spreadsheet, a group chat of twenty-seven and very little sleep. Everyone suddenly expects you to be strong, and fast. You're built for many things, but fast isn't one of them.",
+  "how": [
+    "You started in 1951 because your members had spent centuries killing each other, and someone had the idea that if France and Germany shared their coal and steel, they couldn't turn them into weapons against each other. It worked. In 1957 you added a common market, in 1992 a union, and in 2002 a currency.",
+    "In 2004 you let in ten new members at once, most of them from the old Soviet bloc, and in 2007 Romania and Bulgaria. You won the Nobel Peace Prize in 2012, in the middle of a debt crisis. In 2016 Britain voted to leave, and in 2020 it actually left. Then came a pandemic, a war in Ukraine, an energy crisis and an ally who wants you to pay for your own defence, all within about five years."
+  ],
+  "howYou": "You were born out of the worst family fights in history, and you decided the answer was meetings. Lots of them. It worked: nobody in your family has hit anyone in eighty years. But meetings are slow, and the world has started moving faster than your calendar.",
+  "around": "America is your oldest friend, who has started sending you invoices and asking why you never pay for dinner. Russia is the neighbour you used to buy gas from and who is now the reason you check the locks. China is the shop that sells you everything cheaper and doesn't care about your rules. Britain is the ex who left the group chat in 2020 and still reads it. Ukraine and Moldova are the friends who've asked to move in. And inside the house, the frugal ones and the Mediterranean ones are arguing about who pays for the heating, while one member vetoes the thermostat.",
+  "life": [
+    "If you're the EU this year, it looks like this. You're the responsible one, with the rules, the forms, the shared calendar and a family that mostly behaves. You've spent years holding everyone together by talking. Now the people you relied on are less reliable, the world is moving faster, and everyone wants a big decision from you by Friday. You've scheduled a meeting about it for March.",
+    "That's the crossroads: stay a committee or become a team. The committee is fair, slow and safe. The team is fast, which sometimes means going ahead without the one who always says no. This year, pick one thing in your life you've been negotiating for years, and decide it with the people who are ready. The others can join later. They usually do."
+  ],
+  "next": [
+    "You were born out of a terrible fight and you turned peace into a habit, which is one of the great achievements of any age. The lesson from large, slow-moving unions in general is that patience and process keep the peace but rarely win a race. When the world speeds up, the committee has to learn to decide faster.",
+    "Watch out for summits that end in compromises nobody believes in, for leaning on a friend who has started sending invoices, and for treating every decision as a reason for one more meeting."
+  ]
+};
+R.france1958 = {
+  "strengths": ["Nerve", "Reinvention", "Presence", "Independence"],
+  "flaws": ["Pride", "Bluffs", "Won't take the second seat", "Talks to the mirror"],
+  "lucky": "A very tall chair",
+  "avoid": "Admitting it was a bluff",
+  "sign": ["France in 1958 is the sign of the one who lost the big things and decided to keep the bearing. You have had a run of bad years: the job, the relationship, the plan, all gone, and in public. Most people would shrink. You bought a better coat, rewrote your own rules from page one, and walked back into the room as if you had called the meeting. People who knew what had happened are still not sure how you did it.", "You understand something the others do not: that a great deal of power is simply behaving as though you have it, calmly, for long enough. You are not the biggest in the room. You never let anyone check. You speak slowly, you decline the second seat, and you have a talent for the one sentence that everyone remembers and that each person hears differently."],
+  "best": "The one who turns a collapse into a fresh start. You take a life that was falling apart and give it a new constitution: clear rules, a strong centre, a plan that will still be standing in sixty years. You walk away from fights you cannot win, and you do it so gracefully that it looks like strategy, and by then it is. Your confidence is contagious, and the people around you start standing up straighter too.",
+  "worst": "You can mistake the performance for the thing itself. You would rather walk out of a partnership than sit in the second chair, even when the second chair was a good deal. You bluff, and you never admit afterwards that it was one. You make the big decisions alone, at night, and announce them in a way that leaves no room for a reply.",
+  "love": ["Grand, formal and absolutely sure of yourself, even on the days you are not. You court with a speech, you propose with a referendum, and you expect a clear yes. You do not need to be the most attractive person at the party. You need the party to believe you are, and somehow it does.", "You want a partner who will stand beside you at the ceremony and not ask how much it cost. Be careful: you are so good at looking fine that the people who love you only find out you were struggling years later, from someone else."],
+  "friends": "You have fewer friends than you used to and better ones. You are loyal to the people who stood by you in the bad years, and you never quite forgive the ones who wrote you off. At dinner you are the one who ends the argument with a single sentence and then orders the cheese.",
+  "work": "You are the manager who came back. They let you go, the place fell apart, and they called you back on your terms. You rewrite the job description on your first day, give yourself the final say, and cut the projects that were bleeding money before anyone can make a speech about them. You do less well with colleagues who expect to be consulted.",
+  "money": "You redenominated your own finances: one day you crossed off two zeros, started again, and felt richer immediately. You spend on the things that make you look serious, such as the coat, the address and one very expensive item that you will never use but like to mention.",
+  "open": "It is the spring of 1958, and France is on its twenty-somethingth government in twelve years. On the thirteenth of May, the army in Algiers rebels, sets up a committee of public safety and calls for one man. Paratroopers take Corsica. In Paris, people are asking whether the soldiers will land at the airport next. And in a quiet village in the east, a retired general who has been writing his memoirs for twelve years lets it be known that he is available.",
+  "openYou": "You are at the end of a long, humiliating stretch, and everyone is waiting to see whether you collapse or come back. You have decided to come back, and to do it properly: new rules, a new tone, and no apology.",
+  "how": ["In 1945 you were on the winning side of the war, but nobody pretended you had won it alone. You had an empire across Africa and Asia, and you spent the next decade losing pieces of it. In Indochina it ended at Dien Bien Phu in 1954. In 1956 you invaded Suez with Britain and Israel and were made to withdraw within weeks, under pressure from both Washington and Moscow. Since 1954 there has been a war in Algeria that no government could win or end, with terrible violence on both sides, and torture by your own army that would take decades to admit.", "Meanwhile the Fourth Republic changed prime ministers more often than most people change their sheets. In May 1958, with the army in revolt, the president turned to de Gaulle. On the first of June the Assembly voted him in with full powers. Supporters call it a rescue that saved the country from civil war. Critics call it a coup with good manners. Both camps are still writing books about it."],
+  "around": "On the map, America is the ally you resent needing, and Britain is the ally you resent resembling, another empire in a better coat. The Soviet Union is the threat that keeps the alliance together. West Germany, the old enemy, is about to become your closest partner, and you have just started a common market together, the Six, which is about to change everything. Algeria is the war at the centre of it all. And across Africa, the colonies you still hold are about to become countries.",
+  "life": ["In your life this is the year after the fall. The thing you were known for has gone, and everyone is waiting to see how you will take it. You have decided to rewrite the arrangement from the first page: what you do, who decides, what you will no longer put up with. It will feel like a performance at first. Do it anyway. Confidence is something you act out before you feel it.", "Let go of what you cannot keep, and make it look like a choice. It will look like one in hindsight, and it will be one if you choose it now."],
+  "next": ["What you are doing works, and it can last far longer than anyone expects. The lesson from people who reinvent themselves after a fall is a general one: the new posture holds as long as it is backed by real work underneath, and it cracks the day it becomes only a posture. The people who last are the ones who rebuild the substance while they perform the confidence.", "Watch out for confusing the bluff with the strength, for walking out of partnerships just to avoid the second chair, and for the young people around you who will one day find your grand style a little old. Leave room for them before they take to the streets."]
+};
 return R; })();

@@ -10,17 +10,17 @@ window.EMPIRE_DATA = (function () {
     tagline: "Astrology, with receipts.",
     /* Homepage headlines: one is picked at random each time the page opens. */
     heroes: [
-      { h1: "Metternich hosted the peace. You can’t even host brunch.", sub: "Twenty-four empires have seen how you handle a guest list. Answer 26 questions to find out which one you are." },
-      { h1: "Franz Joseph was at his desk by four. What’s your excuse?", sub: "He read every file for sixty-eight years, and the empire still fell apart. Find out which of 24 empires you are." },
-      { h1: "Napoleon also said it would only take three weeks.", sub: "Your renovation, your startup and your relationship have all been warned. Answer 26 questions to find out which of 24 empires you are." },
-      { h1: "Bismarck says you’re fighting on too many fronts.", sub: "Work, family and that one friend from university. Answer 26 questions to find out which of 24 empires you are." },
-      { h1: "It’s complicated. Ask Austria-Hungary.", sub: "Two capitals, one emperor, and a deal renegotiated every ten years. Answer 26 questions to find out which of 24 empires you are." },
-      { h1: "Your relationship has a ten-year renewal clause. So did Austria-Hungary.", sub: "It’s still going, in the sense that nobody has left. Find out which of 24 empires you are." },
-      { h1: "Your therapist has a word for it. The word is Byzantium.", sub: "Excellent walls. Long memory. You’ve been sulking about that wedding since 2009. Answer 26 questions to find out which of 24 empires you really are." },
-      { h1: "Your boss suspects you are Napoleon.", sub: "Three departments by Tuesday, four hours of sleep, and they’ve started meeting without you. Which of 24 empires are you really?" },
-      { h1: "Your ex was right. You are Byzantium.", sub: "Excellent walls. Long memory. Some concerns about the friends. Answer 26 questions to find out which of 24 empires you really are." },
-      { h1: "Napoleon has notes on your love life.", sub: "He also has notes on your job, your friends and your overdraft. Answer 26 questions and find out which of 24 empires you are." },
-      { h1: "You’re not a Scorpio. You’re Austria-Hungary.", sub: "Twelve star signs can’t explain why you’re still in that arrangement. Twenty-four empires can, and they have receipts." }
+      { h1: "Metternich hosted the peace. You can’t even host brunch.", sub: "Thirty-seven empires have seen how you handle a guest list. Answer 26 questions to find out which one you are." },
+      { h1: "Franz Joseph was at his desk by four. What’s your excuse?", sub: "He read every file for sixty-eight years, and the empire still fell apart. Find out which of 37 empires you are." },
+      { h1: "Napoleon also said it would only take three weeks.", sub: "Your renovation, your startup and your relationship have all been warned. Answer 26 questions to find out which of 37 empires you are." },
+      { h1: "Bismarck says you’re fighting on too many fronts.", sub: "Work, family and that one friend from university. Answer 26 questions to find out which of 37 empires you are." },
+      { h1: "It’s complicated. Ask Austria-Hungary.", sub: "Two capitals, one emperor, and a deal renegotiated every ten years. Answer 26 questions to find out which of 37 empires you are." },
+      { h1: "Your relationship has a ten-year renewal clause. So did Austria-Hungary.", sub: "It’s still going, in the sense that nobody has left. Find out which of 37 empires you are." },
+      { h1: "Your therapist has a word for it. The word is Byzantium.", sub: "Excellent walls. Long memory. You’ve been sulking about that wedding since 2009. Answer 26 questions to find out which of 37 empires you really are." },
+      { h1: "Your boss suspects you are Napoleon.", sub: "Three departments by Tuesday, four hours of sleep, and they’ve started meeting without you. Which of 37 empires are you really?" },
+      { h1: "Your ex was right. You are Byzantium.", sub: "Excellent walls. Long memory. Some concerns about the friends. Answer 26 questions to find out which of 37 empires you really are." },
+      { h1: "Napoleon has notes on your love life.", sub: "He also has notes on your job, your friends and your overdraft. Answer 26 questions and find out which of 37 empires you are." },
+      { h1: "You’re not a Scorpio. You’re Austria-Hungary.", sub: "Twelve star signs can’t explain why you’re still in that arrangement. Thirty-six empires can, and they have receipts." }
     ],
     disclaimer: "No birth dates were consulted in the making of this reading."
   };
@@ -231,7 +231,18 @@ window.EMPIRE_DATA = (function () {
     austria: { file: "Flag of the Habsburg Monarchy.svg", by: "ThrashedParanoid and Peregrine981.", license: "Public domain", note: "The black-yellow of the Habsburg monarchy." },
     usa: { file: "Flag of the United States.svg", by: "Uploaded by Dbenbenn; edited by users such as Zscout370, Jac", license: "Public domain", note: "The Stars and Stripes." },
     hre: { file: "Banner of the Holy Roman Emperor without haloes (1400-1806).svg", by: "David Liuzzo, eagle by N3MO (re-uploaded by Dragovit)", license: "CC BY-SA 3.0", note: "The imperial banner with the black eagle on gold." },
-    ottoman1650: { file: "Flag of Ottoman Empire (1517-1793).svg", by: "Kurmanbek", license: "Public domain", note: "The red banner with crescent flown before 1793." }
+    ottoman1650: { file: "Flag of Ottoman Empire (1517-1793).svg", by: "Kurmanbek", license: "Public domain", note: "The red banner with crescent flown before 1793." },
+    norse: { file: "Raven Banner.svg", by: "Skydrake", license: "CC BY-SA 3.0", note: "The raven banner, after a coin struck by a Norse king of Dublin." },
+    ussr: { file: "Flag of the Soviet Union.svg", by: "СССР", license: "Public domain", note: "The hammer and sickle, in its 1955 version." },
+    commonwealth: { file: "Flaga Rzeczypospolitej Obojga Narodow ogolna.svg", by: "Olek Remesz", license: "CC BY-SA 2.5", note: "The royal banner of the Vasa kings. The Commonwealth flew banners, not a national flag." },
+    persia: { file: "Standard of Cyrus the Great.svg", by: "Sodacan", license: "Public domain", note: "The falcon standard of Cyrus the Great, as reconstructed." },
+    chinanow: { file: "Flag of the People's Republic of China.svg", by: "Zeng Liansong", license: "Public domain", note: "The five-star red flag, flown since 1949." },
+    aztec: { file: "Aztec ritual banner.svg", by: "MotionlessCube", license: "CC BY 4.0", note: "A ritual feather banner, a pamitl. The Aztecs carried standards, not flags." },
+    dutch: { file: "Statenvlag.svg", by: "Dr. Feelgood", license: "Public domain", note: "The States flag, whose red stripe was replacing the orange in these years." },
+    mali: { file: "Flag of the Mali Empire.svg", by: "Dekodrak", license: "Public domain", note: "A conjectural flag. No flag of Mali survives that we can be sure of." },
+    athens: { file: "Owl of Athena.svg", by: "RootOfAllLight", license: "CC BY-SA 4.0", note: "The little owl of Athena, as struck on Athenian silver. Athens used emblems, not flags." },
+    dacia: { file: "Dacian Draco.svg", by: "Philg88 and samhanin", license: "CC BY 3.0", note: "The draco, the wolf-headed standard that howled in the wind." },
+    eunow: { file: "Flag of Europe.svg", by: "Verdy p and others", license: "Public domain", note: "Twelve gold stars on blue. The number never changes, whatever the membership." }
   };
 
   /* ---------- Empires ---------- */
