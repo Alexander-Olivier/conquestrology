@@ -223,6 +223,7 @@ window.EMPIRE_DATA = (function () {
     german: { file: "Flag of Germany (1867\u20131918).svg", by: "Original: Adolf Soetbeer, Otto von Bismarck\u2002Vector:  B1mbo, ", license: "Public domain", note: "The black-white-red of the Empire, 1871 to 1918." },
     russia: { file: "Flag of Russia.svg", by: "Peter the Great", license: "Public domain", note: "The white-blue-red tricolour, Russia's civil flag from 1896." },
     france: { file: "Flag of France.svg", by: "Original: Unknown\u2002Vector:  SKopp", license: "Public domain", note: "The tricolour, carried by the Grande Armee." },
+    france1958: { file: "Flag of France.svg", by: "Original: Unknown\u2002Vector:  SKopp", license: "Public domain", note: "The tricolour, the flag of the Fifth Republic since its first day." },
     spain: { file: "Flag of Cross of Burgundy.svg", by: "Ningyou.", license: "Public domain", note: "The Cross of Burgundy, Spain's military flag for three centuries." },
     portugal: { file: "Flag of Portugal (1495).svg", by: "Guilherme Paula", license: "Public domain", note: "The royal arms of Portugal as flown in 1495." },
     japan: { file: "Flag of Japan (1870\u20131999).svg", by: "kahusi - (Talk)", license: "Public domain", note: "The Hinomaru, adopted for ships in 1870." },
